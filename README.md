@@ -76,3 +76,15 @@ npm start
 ## License
 
 This project is licensed under the MIT License.
+
+## Build directory
+
+Run these commands from a fresh clone. The application and its lockfile are in `Sales Management System/`, not the repository root.
+
+```sh
+cd "Sales Management System"
+pnpm install --frozen-lockfile
+pnpm run dev
+```
+
+Use the same directory as the base for a deployment build.
